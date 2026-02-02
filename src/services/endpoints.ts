@@ -1,0 +1,15 @@
+export const ENDPOINTS = {
+    LOGIN: 'login',
+    REGISTER: 'register',
+    LOGOUT: 'logout',
+    DELETE_ACCOUNT: 'user/delete-account',
+    USER: 'user',
+    CHANGE_PASSWORD: 'user/change-password',
+    UPDATE_PROFILE: 'user/update-profile',
+    PRODUCT_GENERATIONS: 'product-generation',
+    SUBSCRIPTION_PLANS: 'subscription-plans',
+    DOWNLOAD: 'download',
+    USER_CREDITS: 'user/credits',
+    PUSH_TOKEN: 'user/push-tokens',
+    CREATE:'create',
+};
